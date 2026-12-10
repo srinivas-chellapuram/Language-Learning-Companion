@@ -1,0 +1,30 @@
+{
+  "words": [
+    {
+      "id": "b2fe06c8",
+      "word": "Gazing",
+      "meaning": "looking steadily and intently at someone or something for a long time,",
+      "language": "English",
+      "category": "Daily conversation",
+      "examples": [
+        "I learned the word 'Gazing' today.",
+        "The word 'Gazing' is related to looking steadily and intently at someone or something for a long time,."
+      ],
+      "memory_tip": "Connect 'Gazing' with 'looking steadily and intently at someone or something for a long time,'. Say it aloud and create your own sentence.",
+      "created": "2026-12-09",
+      "due": "2026-12-09",
+      "interval": 0,
+      "reps": 0,
+      "ease": 2.5,
+      "right": 0,
+      "wrong": 0
+    }
+  ],
+  "activity": {
+    "2026-12-09": 1
+  },
+  "daily_goal": 9,
+  "streak": 1,
+  "last_active": "2026-12-09",
+  "reviews": []
+}
